@@ -18,6 +18,7 @@
 | gbro-collage-broll (needs GEMINI_API_KEY; written for Codex image_gen) | pyang5166/gbro-collage-broll (MIT) | `.claude/skills/gbro-collage-broll` | `upload-zips/gbro-collage-broll.zip` |
 | ponytail (main skill only; the 5 sub-skills and hooks not included) | DietrichGebert/ponytail (MIT) | `.claude/skills/ponytail` | `upload-zips/ponytail.zip` |
 | lemo-opuscar (wrapper: clones lemomo-ai/lemo-opuscar and installs npm/pip deps at run time) | visualxintelligence/motion-tools-and-skills (MIT) | `.claude/skills/lemo-opuscar` | `upload-zips/lemo-opuscar.zip` |
+| graphify (installs the `graphifyy` pip package at run time) | safishamsi/graphify (Apache-2.0) | `.claude/skills/graphify` | `upload-zips/graphify.zip` |
 
 Frontmatter trimmed to claude.ai-allowed keys (impeccable: removed version/user-invocable/argument-hint; taste-skill and context7 renamed to match their folder).
 
